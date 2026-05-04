@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', sans-serif; /* new modern font */
+}
+
+body {
+    background: linear-gradient(135deg, #2c3e50, #3498db); /* gradient background */
+    text-align: center;
+    color: #f0f0f0;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: grid; /* switched from flex to grid */
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 1.2vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 0.5rem;
+    border: 2px solid #ecf0f1;
+    background-color: #34495e;
+    font-size: 7vmin;
+    color: #e74c3c;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.box:hover {
+    background-color: #3c5a72;
+    transform: scale(1.05); /* subtle hover effect */
+    cursor: pointer;
+}
+
+#reset-btn, #new-btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    background-color: #27ae60;
+    color: #fff;
+    border-radius: 0.5rem;
+    border: none;
+    margin: 0.5rem;
+    transition: background-color 0.3s ease;
+}
+
+#reset-btn:hover, #new-btn:hover {
+    background-color: #2ecc71;
+    cursor: pointer;
+}
+
+#msg {
+    color: #f1c40f;
+    font-size: 4.5vmin;
+    font-weight: bold;
+    text-shadow: 2px 2px #000;
+}
+
+.msg-container {
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.hide {
+    display: none;
+}

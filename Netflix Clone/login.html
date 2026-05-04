@@ -1,0 +1,48 @@
+<!doctype html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Netflix — Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-page">
+  <header class="brand">
+    <div class="logo">NETFLIX</div>
+  </header>
+
+  <main class="auth-card">
+   -  <h1>Sign In</h1>
+    
+    <form action="home.html" method="get" class="form">
+      <label>
+        Email or phone
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+
+      <label>
+        Password
+        <input type="password" name="password" placeholder="Password" required />
+      </label>
+
+      <button class="btn primary" type="submit">Sign In</button>
+
+      <div class="low-row">
+        <label class="remember">
+          <input type="checkbox" name="remember" /> Remember me
+        </label>
+        <a href="reset.html" class="link">Forgot your password?</a>
+      </div>
+
+      <div class="signup-hint">
+        New to Netfiix? <a href="genres.html">Create an account</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="auth-footer">
+    <p>Enjoy your stay our favorite customer.</p>
+  </footer>
+  
+<script src="script.js"></script>
+</body>
+</html>

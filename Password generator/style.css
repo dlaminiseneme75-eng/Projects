@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #fff;
+  color: #333;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 350px;
+  text-align: center;
+}
+
+.card h1 {
+  margin-bottom: 20px;
+  color: #2a5298;
+}
+
+.options {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.options label {
+  display: block;
+  margin: 8px 0;
+}
+
+.generate, .copy {
+  background: #2a5298;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin: 10px 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.generate:hover, .copy:hover {
+  background: #1e3c72;
+}
+
+#result {
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  word-wrap: break-word;
+}

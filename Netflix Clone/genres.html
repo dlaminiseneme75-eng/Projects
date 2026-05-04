@@ -1,0 +1,70 @@
+<!doctype html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pick Genres — Netfiix</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-page">
+  <header class="brand">
+    <div class="logo">NETFIIX</div>
+  </header>
+
+  <main class="auth-card">
+    <h1>Pick your favorite genres</h1>
+    <p>Choose a few — we'll use this to personalize recommendations.</p>
+
+    <form action="payment.html" method="get" class="genres-grid">
+      <!-- Each button is a label with checkbox styled with CSS -->
+      <label class="genre">
+        <input type="checkbox" name="genres" value="action" />
+        <span class="genre-name">Action</span>
+      </label>
+
+      <label class="genre">
+        <input type="checkbox" name="genres" value="drama" />
+        <span class="genre-name">Drama</span>
+      </label>
+
+      <label class="genre">
+        <input type="checkbox" name="genres" value="comedy" />
+        <span class="genre-name">Comedy</span>
+      </label>
+
+      <label class="genre">
+        <input type="checkbox" name="genres" value="thriller" />
+        <span class="genre-name">Thriller</span>
+      </label>
+
+      <label class="genre">
+        <input type="checkbox" name="genres" value="sci-fi" />
+        <span class="genre-name">Sci-Fi</span>
+      </label>
+
+      <label class="genre">
+        <input type="checkbox" name="genres" value="documentary" />
+        <span class="genre-name">Documentary</span>
+      </label>
+
+      <label class="genre">
+        <input type="checkbox" name="genres" value="romance" />
+        <span class="genre-name">Romance</span>
+      </label>
+
+      <label class="genre">
+        <input type="checkbox" name="genres" value="horror" />
+        <span class="genre-name">Horror</span>
+      </label>
+
+      <div class="genres-actions">
+        <a class="btn ghost" href="login.html">Skip</a>
+        <button class="btn primary" type="submit">Continue</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="auth-footer">You can update genres later in settings (when adding backend).</footer>
+  
+<script src="script.js"></script>
+</body>
+</html>
